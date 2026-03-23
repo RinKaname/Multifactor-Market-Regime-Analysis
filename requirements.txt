@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+hmmlearn
+arch
+yfinance
+pandas-datareader
+streamlit
+matplotlib
+seaborn
+statsmodels
